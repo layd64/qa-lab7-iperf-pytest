@@ -1,0 +1,72 @@
+[
+  {
+    "Interval": "0.00-1.00",
+    "Transfer": 6.0,
+    "Bitrate": 50.2,
+    "Retr": 0.0,
+    "Cwnd": 639.0
+  },
+  {
+    "Interval": "1.00-2.00",
+    "Transfer": 6.0,
+    "Bitrate": 50.4,
+    "Retr": 0.0,
+    "Cwnd": 639.0
+  },
+  {
+    "Interval": "2.00-3.00",
+    "Transfer": 5.88,
+    "Bitrate": 49.3,
+    "Retr": 0.0,
+    "Cwnd": 639.0
+  },
+  {
+    "Interval": "3.00-4.00",
+    "Transfer": 5.88,
+    "Bitrate": 49.1,
+    "Retr": 0.0,
+    "Cwnd": 639.0
+  },
+  {
+    "Interval": "4.00-5.00",
+    "Transfer": 6.0,
+    "Bitrate": 50.5,
+    "Retr": 0.0,
+    "Cwnd": 639.0
+  },
+  {
+    "Interval": "5.00-6.00",
+    "Transfer": 5.88,
+    "Bitrate": 49.3,
+    "Retr": 0.0,
+    "Cwnd": 639.0
+  },
+  {
+    "Interval": "6.00-7.00",
+    "Transfer": 6.0,
+    "Bitrate": 50.2,
+    "Retr": 0.0,
+    "Cwnd": 639.0
+  },
+  {
+    "Interval": "7.00-8.00",
+    "Transfer": 6.0,
+    "Bitrate": 50.4,
+    "Retr": 0.0,
+    "Cwnd": 639.0
+  },
+  {
+    "Interval": "8.00-9.00",
+    "Transfer": 5.88,
+    "Bitrate": 49.3,
+    "Retr": 0.0,
+    "Cwnd": 639.0
+  },
+  {
+    "Interval": "9.00-10.01",
+    "Transfer": 5.88,
+    "Bitrate": 49.1,
+    "Retr": 0.0,
+    "Cwnd": 639.0
+  }
+]

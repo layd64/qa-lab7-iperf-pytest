@@ -1,0 +1,5 @@
+$ iperf3 -c 127.0.0.1 -p 5299 -i 1 -t 10 -b 50M
+
+
+STDERR:
+iperf3: error - unable to connect to server - server may have stopped running or use a different port, firewall issue, etc.: Connection refused
